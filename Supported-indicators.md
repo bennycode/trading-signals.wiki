@@ -1,4 +1,4 @@
-## Supported indicators
+## Indicators
 
 - [ ] Accumulation Distribution Line (ADL)
 - [x] Average Directional Index (ADX)
