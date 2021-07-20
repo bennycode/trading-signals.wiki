@@ -14,7 +14,7 @@
 - [ ] On Balance Volume (OBV)
 - [ ] Parabolic Stop and Reverse (PSAR)
 - [x] Rate of Change (ROC)
-- [ ] Relative Strength Index (RSI)
+- [x] Relative Strength Index (RSI)
 - [x] Simple Moving Average (SMA)
 - [x] Smoothed Moving Average (SMMA)
 - [ ] Stochastic Oscillator (KD)
