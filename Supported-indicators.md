@@ -20,7 +20,7 @@
 - [ ] Stochastic Oscillator (KD)
 - [x] Stochastic RSI (StochRSI)
 - [ ] Triple Exponentially Smoothed Average (TRIX)
-- [ ] Typical Price.
+- [ ] Typical Price
 - [ ] Volume Weighted Average Price (VWAP)
 - [ ] Volume Profile (VP)
 - [x] Exponential Moving Average (EMA)
